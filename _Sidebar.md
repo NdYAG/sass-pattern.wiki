@@ -1,3 +1,4 @@
+* [Install](#install)
 * [Arrange](#arrange)
   * [Media Object](#media-object)
   * [Flag Object](#flag-object)
