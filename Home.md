@@ -2,6 +2,14 @@
 
 The 'devDependency' for quick Sass development.
 
+## Install
+
+`bower install neutron`
+
+```scss
+@import "neutron";
+```
+
 ## Arrange
 
 These three objects helps you achieve the most common design layouts.
