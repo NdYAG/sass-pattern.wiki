@@ -133,7 +133,7 @@ Style a button without worrying about cross-device style differences.
 
 ### Typography
 
-```
+```scss
 // API
 
 %SansSerif
@@ -150,7 +150,7 @@ Style a button without worrying about cross-device style differences.
 ```
 
 ### Retina
-```
+```scss
 @mixin Retina($img, $img2x, $bgSize: cover)
 
 @mixin HalfPixelBorder($color, $dir)
