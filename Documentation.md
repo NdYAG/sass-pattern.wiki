@@ -103,7 +103,7 @@ The header of a story in Douban Music:
 
 ## Button
 
-```
+```scss
 // API
 @mixin Button {
     @content;
