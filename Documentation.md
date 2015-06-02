@@ -106,7 +106,7 @@ The header of a story in Douban Music:
 ```
 // API
 @mixin Button {
-    @content
+    @content;
 }
 %Button
 ```
@@ -187,10 +187,10 @@ Style a button without worrying about cross-device style differences.
 @mixin ResetMobile
 
 @mixin ResetTitle($h1, $h2, $h3, $h4, $h5, $h6) {
-    @content
+    @content;
 }
 
 @mixin Reset {
-    @content
+    @content;
 }
 ```
