@@ -105,6 +105,9 @@ The header of a story in Douban Music:
 
 ```
 // API
+@mixin Button {
+    @content
+}
 %Button
 ```
 
@@ -135,14 +138,17 @@ Style a button without worrying about cross-device style differences.
 
 ```scss
 // API
-
+@mixin SansSerif
 %SansSerif
 
-%FontSmoothing
+@mixin Smoothing
+%Smoothing
 
+@mixin Kerning
 %Kerning
 
 // One-line truncating, with ellipsis behind
+@mixin Ellipsis
 %Ellipsis
 
 // Multiline truncating, with ellipsis behind
@@ -159,5 +165,32 @@ Style a button without worrying about cross-device style differences.
 ```scss
 .sprite {
     @include Retina('img.png', 'img@2x.png', 100px 50px);
+}
+```
+
+### Shape
+```scss
+@mixin Rect($width, $height, $radius: 0)
+
+@mixin Square($length, $radius: 0)
+
+@mixin Circle($diameter)
+
+// auto scaling
+@mixin Ratio($ratio)
+```
+
+### Reset
+```scss
+@mixin ResetElement
+
+@mixin ResetMobile
+
+@mixin ResetTitle($h1, $h2, $h3, $h4, $h5, $h6) {
+    @content
+}
+
+@mixin Reset {
+    @content
 }
 ```
