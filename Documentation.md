@@ -186,7 +186,7 @@ Style a button without worrying about cross-device style differences.
 
 @mixin ResetMobile
 
-// arguments $h1 ~ $h6 are optional
+// arguments $h1 ~ $h6 are all optional
 @mixin ResetTitle($h1, $h2, $h3, $h4, $h5, $h6) {
     @content;
 }
