@@ -4,10 +4,10 @@ The 'devDependency' for quick Sass development.
 
 ## Install
 
-`bower install neutron`
+`bower install sass-pattern`
 
 ```scss
-@import "neutron";
+@import "sass-pattern";
 ```
 
 ## Arrange
