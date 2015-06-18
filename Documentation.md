@@ -1,4 +1,4 @@
-# Neutron
+# sass-pattern
 
 The 'devDependency' for quick Sass development.
 
