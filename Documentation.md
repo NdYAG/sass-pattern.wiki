@@ -6,6 +6,8 @@ The 'devDependency' for quick Sass development.
 
 `bower install sass-pattern`
 
+`npm install sass-pattern`
+
 ```scss
 @import "sass-pattern";
 ```
